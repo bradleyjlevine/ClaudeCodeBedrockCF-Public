@@ -1,0 +1,386 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: Multiple Bedrock Application Inference Profiles for Claude Models
+
+Parameters:
+  Org:
+    Type: String
+    Default: 5ingularity
+    Description: Organization name (default = 5ingularity)
+
+  Project:
+    Type: String
+    Default: ClaudeCode
+    Description: Project name (default = ClaudeCode)
+
+Resources:
+  Claude4SonnetProfile:
+    Type: AWS::Bedrock::ApplicationInferenceProfile
+    Properties:
+      InferenceProfileName: Claude4Sonnet
+      Description: Claude 4 Sonnet Application Profile
+      ModelSource:
+        CopyFrom: !Sub "arn:aws:bedrock:${AWS::Region}:${AWS::AccountId}:inference-profile/us.anthropic.claude-sonnet-4-20250514-v1:0"
+      Tags:
+        - Key: Organization
+          Value: !Ref Org
+        - Key: Project
+          Value: !Ref Project
+  Claude45SonnetProfile:
+    Type: AWS::Bedrock::ApplicationInferenceProfile
+    Properties:
+      InferenceProfileName: Claude45Sonnet
+      Description: Claude 4.5 Sonnet Application Profile
+      ModelSource:
+        CopyFrom: !Sub "arn:aws:bedrock:${AWS::Region}:${AWS::AccountId}:inference-profile/us.anthropic.claude-sonnet-4-5-20250929-v1:0"
+      Tags:
+        - Key: Organization
+          Value: !Ref Org
+        - Key: Project
+          Value: !Ref Project
+  Claude37SonnetProfile:
+    Type: AWS::Bedrock::ApplicationInferenceProfile
+    Properties:
+      InferenceProfileName: Claude37Sonnet
+      Description: Claude 3.7 Sonnet Application Profile
+      ModelSource:
+        CopyFrom: !Sub "arn:aws:bedrock:${AWS::Region}:${AWS::AccountId}:inference-profile/us.anthropic.claude-3-7-sonnet-20250219-v1:0"
+      Tags:
+        - Key: Organization
+          Value: !Ref Org
+        - Key: Project
+          Value: !Ref Project
+
+  Claude35HaikuProfile:
+    Type: AWS::Bedrock::ApplicationInferenceProfile
+    Properties:
+      InferenceProfileName: Claude35Haiku
+      Description: Claude 3.5 Haiku Application Profile
+      ModelSource:
+        CopyFrom: !Sub "arn:aws:bedrock:${AWS::Region}:${AWS::AccountId}:inference-profile/us.anthropic.claude-3-5-haiku-20241022-v1:0"
+      Tags:
+        - Key: Organization
+          Value: !Ref Org
+        - Key: Project
+          Value: !Ref Project
+
+  Claude35SonnetV2Profile:
+    Type: AWS::Bedrock::ApplicationInferenceProfile
+    Properties:
+      InferenceProfileName: Claude35SonnetV2
+      Description: Claude 3.5 Sonnet v2 Application Profile
+      ModelSource:
+        CopyFrom: !Sub "arn:aws:bedrock:${AWS::Region}:${AWS::AccountId}:inference-profile/us.anthropic.claude-3-5-sonnet-20241022-v2:0"
+      Tags:
+        - Key: Organization
+          Value: !Ref Org
+        - Key: Project
+          Value: !Ref Project
+
+  Claude4OpusProfile:
+    Type: AWS::Bedrock::ApplicationInferenceProfile
+    Properties:
+      InferenceProfileName: Claude4Opus
+      Description: Claude 4 Opus Application Profile
+      ModelSource:
+        CopyFrom: !Sub "arn:aws:bedrock:${AWS::Region}:${AWS::AccountId}:inference-profile/us.anthropic.claude-opus-4-20250514-v1:0"
+      Tags:
+        - Key: Organization
+          Value: !Ref Org
+        - Key: Project
+          Value: !Ref Project
+
+  Claude4Opus41Profile:
+    Type: AWS::Bedrock::ApplicationInferenceProfile
+    Properties:
+      InferenceProfileName: Claude4Opus41
+      Description: Claude 4.1 Opus Application Profile
+      ModelSource:
+        CopyFrom: !Sub "arn:aws:bedrock:${AWS::Region}:${AWS::AccountId}:inference-profile/us.anthropic.claude-opus-4-1-20250805-v1:0"
+      Tags:
+        - Key: Organization
+          Value: !Ref Org
+        - Key: Project
+          Value: !Ref Project
+
+  Claude3HaikuProfile:
+    Type: AWS::Bedrock::ApplicationInferenceProfile
+    Properties:
+      InferenceProfileName: Claude3Haiku
+      Description: Claude 3 Haiku Application Profile
+      ModelSource:
+        CopyFrom: !Sub "arn:aws:bedrock:${AWS::Region}:${AWS::AccountId}:inference-profile/us.anthropic.claude-3-haiku-20240307-v1:0"
+      Tags:
+        - Key: Organization
+          Value: !Ref Org
+        - Key: Project
+          Value: !Ref Project
+
+  Claude3SonnetProfile:
+    Type: AWS::Bedrock::ApplicationInferenceProfile
+    Properties:
+      InferenceProfileName: Claude3Sonnet
+      Description: Claude 3 Sonnet Application Profile
+      ModelSource:
+        CopyFrom: !Sub "arn:aws:bedrock:${AWS::Region}:${AWS::AccountId}:inference-profile/us.anthropic.claude-3-sonnet-20240229-v1:0"
+      Tags:
+        - Key: Organization
+          Value: !Ref Org
+        - Key: Project
+          Value: !Ref Project
+
+  Claude3OpusProfile:
+    Type: AWS::Bedrock::ApplicationInferenceProfile
+    Properties:
+      InferenceProfileName: Claude3Opus
+      Description: Claude 3 Opus Application Profile
+      ModelSource:
+        CopyFrom: !Sub "arn:aws:bedrock:${AWS::Region}:${AWS::AccountId}:inference-profile/us.anthropic.claude-3-opus-20240229-v1:0"
+      Tags:
+        - Key: Organization
+          Value: !Ref Org
+        - Key: Project
+          Value: !Ref Project
+
+Outputs:
+  Claude4SonnetProfileArn:
+    Description: ARN for Claude 4 Sonnet Profile
+    Value: !GetAtt Claude4SonnetProfile.InferenceProfileArn
+
+  Claude45SonnetProfileArn:
+    Description: ARN for Claude 4.5 Sonnet Profile
+    Value: !GetAtt Claude45SonnetProfile.InferenceProfileArn
+    
+  Claude37SonnetProfileArn:
+    Description: ARN for Claude 3.7 Sonnet Profile
+    Value: !GetAtt Claude37SonnetProfile.InferenceProfileArn
+
+  Claude35HaikuProfileArn:
+    Description: ARN for Claude 3.5 Haiku Profile
+    Value: !GetAtt Claude35HaikuProfile.InferenceProfileArn
+
+  Claude35SonnetV2ProfileArn:
+    Description: ARN for Claude 3.5 Sonnet v2 Profile
+    Value: !GetAtt Claude35SonnetV2Profile.InferenceProfileArn
+
+  Claude4OpusArn:
+    Description: ARN for Claude 4 Opus Profile
+    Value: !GetAtt Claude4OpusProfile.InferenceProfileArn
+
+  Claude4Opus41Arn:
+    Description: ARN for Claude 4.1 Opus Profile
+    Value: !GetAtt Claude4Opus41Profile.InferenceProfileArn
+
+  Claude3HaikuProfileArn:
+    Description: ARN for Claude 3 Haiku Profile
+    Value: !GetAtt Claude3HaikuProfile.InferenceProfileArn
+
+  Claude3SonnetProfileArn:
+    Description: ARN for Claude 3 Sonnet Profile
+    Value: !GetAtt Claude3SonnetProfile.InferenceProfileArn
+
+  Claude3OpusProfileArn:
+    Description: ARN for Claude 3 Opus Profile
+    Value: !GetAtt Claude3OpusProfile.InferenceProfileArn
+
+  Claude4SonnetSettingsExample:
+    Description: Claude Code settings.json example for Claude 4 Sonnet with 1M context window
+    Value: !Sub
+      - |
+        # After deployment, placeholders are resolved automatically
+        # .claude/settings.json example:
+        {
+          "$schema": "https://json.schemastore.org/claude-code-settings.json",
+          "model": "${SonnetArn}",
+          "env": {
+            "CLAUDE_CODE_USE_BEDROCK": "1",
+            "AWS_REGION": "${AWS::Region}",
+            "ANTHROPIC_MODEL": "${SonnetArn}",
+            "ANTHROPIC_SMALL_FAST_MODEL": "${HaikuArn}",
+            "ANTHROPIC_CUSTOM_HEADERS": {
+              "anthropic-beta": "context-1m-2025-08-07,interleaved-thinking-2025-05-14,dev-full-thinking-2025-05-14"
+            },
+            "ANTHROPIC_DEFAULT_HAIKU_MODEL": "${HaikuArn}",
+            "ANTHROPIC_DEFAULT_SONNET_MODEL": "${DefaultSonnetArn}",
+            "ANTHROPIC_DEFAULT_OPUS_MODEL": "${DefaultOpusArn}",
+            "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "4096",
+            "MAX_THINKING_TOKENS": "1024"
+          }
+        }
+      - { SonnetArn: !GetAtt Claude4SonnetProfile.InferenceProfileArn, HaikuArn: !GetAtt Claude35HaikuProfile.InferenceProfileArn, DefaultSonnetArn: !GetAtt Claude4SonnetProfile.InferenceProfileArn, DefaultOpusArn: !GetAtt Claude4Opus41Profile.InferenceProfileArn }
+
+  Claude45SonnetSettingsExample:
+    Description: Claude Code settings.json example for Claude 4.5 Sonnet
+    Value: !Sub
+      - |
+        # After deployment, placeholders are resolved automatically
+        # .claude/settings.json example:
+        {
+          "$schema": "https://json.schemastore.org/claude-code-settings.json",
+          "model": "${Sonnet45Arn}",
+          "env": {
+            "CLAUDE_CODE_USE_BEDROCK": "1",
+            "AWS_REGION": "${AWS::Region}",
+            "ANTHROPIC_MODEL": "${Sonnet45Arn}",
+            "ANTHROPIC_SMALL_FAST_MODEL": "${HaikuArn}",
+            "ANTHROPIC_CUSTOM_HEADERS": {
+              "anthropic-beta": "context-management-2025-06-27,interleaved-thinking-2025-05-14,dev-full-thinking-2025-05-14"
+            },
+            "ANTHROPIC_DEFAULT_HAIKU_MODEL": "${HaikuArn}",
+            "ANTHROPIC_DEFAULT_SONNET_MODEL": "${DefaultSonnetArn}",
+            "ANTHROPIC_DEFAULT_OPUS_MODEL": "${DefaultOpusArn}",
+            "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "4096",
+            "MAX_THINKING_TOKENS": "1024"
+          }
+        }
+      - { Sonnet45Arn: !GetAtt Claude45SonnetProfile.InferenceProfileArn, HaikuArn: !GetAtt Claude35HaikuProfile.InferenceProfileArn, DefaultSonnetArn: !GetAtt Claude45SonnetProfile.InferenceProfileArn, DefaultOpusArn: !GetAtt Claude4Opus41Profile.InferenceProfileArn }
+
+  Claude37SonnetSettingsExample:
+    Description: Claude Code settings.json example for Claude 3.7 Sonnet
+    Value: !Sub
+      - |
+        # After deployment, placeholders are resolved automatically
+        # .claude/settings.json example:
+        {
+          "$schema": "https://json.schemastore.org/claude-code-settings.json",
+          "model": "${Sonnet37Arn}",
+          "env": {
+            "CLAUDE_CODE_USE_BEDROCK": "1",
+            "AWS_REGION": "${AWS::Region}",
+            "ANTHROPIC_MODEL": "${Sonnet37Arn}",
+            "ANTHROPIC_SMALL_FAST_MODEL": "${HaikuArn}",
+            "ANTHROPIC_CUSTOM_HEADERS": {
+              "anthropic-beta": "computer-use-2025-01-24,output-128k-2025-02-19,token-efficient-tools-2025-02-19"
+            },
+            "ANTHROPIC_DEFAULT_HAIKU_MODEL": "${HaikuArn}",
+            "ANTHROPIC_DEFAULT_SONNET_MODEL": "${DefaultSonnetArn}",
+            "ANTHROPIC_DEFAULT_OPUS_MODEL": "${DefaultOpusArn}",
+            "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "4096",
+            "MAX_THINKING_TOKENS": "1024"
+          }
+        }
+      - { Sonnet37Arn: !GetAtt Claude37SonnetProfile.InferenceProfileArn, HaikuArn: !GetAtt Claude35HaikuProfile.InferenceProfileArn, DefaultSonnetArn: !GetAtt Claude4SonnetProfile.InferenceProfileArn, DefaultOpusArn: !GetAtt Claude4Opus41Profile.InferenceProfileArn }
+
+  Claude4OpusSettingsExample:
+    Description: Claude Code settings.json example for Claude 4 Opus
+    Value: !Sub
+      - |
+        # After deployment, placeholders are resolved automatically
+        # .claude/settings.json example:
+        {
+          "$schema": "https://json.schemastore.org/claude-code-settings.json",
+          "model": "${OpusArn}",
+          "env": {
+            "CLAUDE_CODE_USE_BEDROCK": "1",
+            "AWS_REGION": "${AWS::Region}",
+            "ANTHROPIC_MODEL": "${OpusArn}",
+            "ANTHROPIC_SMALL_FAST_MODEL": "${HaikuArn}",
+            "ANTHROPIC_CUSTOM_HEADERS": {
+              "anthropic-beta": "interleaved-thinking-2025-05-14,dev-full-thinking-2025-05-14"
+            },
+            "ANTHROPIC_DEFAULT_HAIKU_MODEL": "${HaikuArn}",
+            "ANTHROPIC_DEFAULT_SONNET_MODEL": "${DefaultSonnetArn}",
+            "ANTHROPIC_DEFAULT_OPUS_MODEL": "${DefaultOpusArn}",
+            "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "4096",
+            "MAX_THINKING_TOKENS": "1024"
+          }
+        }
+      - { OpusArn: !GetAtt Claude4OpusProfile.InferenceProfileArn, HaikuArn: !GetAtt Claude35HaikuProfile.InferenceProfileArn, DefaultSonnetArn: !GetAtt Claude4SonnetProfile.InferenceProfileArn, DefaultOpusArn: !GetAtt Claude4Opus41Profile.InferenceProfileArn }
+
+  Claude4Opus41SettingsExample:
+    Description: Claude Code settings.json example for Claude 4.1 Opus
+    Value: !Sub
+      - |
+        # After deployment, placeholders are resolved automatically
+        # .claude/settings.json example:
+        {
+          "$schema": "https://json.schemastore.org/claude-code-settings.json",
+          "model": "${Opus41Arn}",
+          "env": {
+            "CLAUDE_CODE_USE_BEDROCK": "1",
+            "AWS_REGION": "${AWS::Region}",
+            "ANTHROPIC_MODEL": "${Opus41Arn}",
+            "ANTHROPIC_SMALL_FAST_MODEL": "${HaikuArn}",
+            "ANTHROPIC_CUSTOM_HEADERS": {
+              "anthropic-beta": "interleaved-thinking-2025-05-14,dev-full-thinking-2025-05-14"
+            },
+            "ANTHROPIC_DEFAULT_HAIKU_MODEL": "${HaikuArn}",
+            "ANTHROPIC_DEFAULT_SONNET_MODEL": "${DefaultSonnetArn}",
+            "ANTHROPIC_DEFAULT_OPUS_MODEL": "${DefaultOpusArn}",
+            "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "4096",
+            "MAX_THINKING_TOKENS": "1024"
+          }
+        }
+      - { Opus41Arn: !GetAtt Claude4Opus41Profile.InferenceProfileArn, HaikuArn: !GetAtt Claude35HaikuProfile.InferenceProfileArn, DefaultSonnetArn: !GetAtt Claude45SonnetProfile.InferenceProfileArn, DefaultOpusArn: !GetAtt Claude4Opus41Profile.InferenceProfileArn }
+
+  Claude35SonnetV2SettingsExample:
+    Description: Claude Code settings.json example for Claude 3.5 Sonnet v2
+    Value: !Sub
+      - |
+        # After deployment, placeholders are resolved automatically
+        # .claude/settings.json example:
+        {
+          "$schema": "https://json.schemastore.org/claude-code-settings.json",
+          "model": "${SonnetV2Arn}",
+          "env": {
+            "CLAUDE_CODE_USE_BEDROCK": "1",
+            "AWS_REGION": "${AWS::Region}",
+            "ANTHROPIC_MODEL": "${SonnetV2Arn}",
+            "ANTHROPIC_SMALL_FAST_MODEL": "${HaikuArn}",
+            "ANTHROPIC_CUSTOM_HEADERS": {
+              "anthropic-beta": "computer-use-2024-10-22"
+            },
+            "ANTHROPIC_DEFAULT_HAIKU_MODEL": "${HaikuArn}",
+            "ANTHROPIC_DEFAULT_SONNET_MODEL": "${DefaultSonnetArn}",
+            "ANTHROPIC_DEFAULT_OPUS_MODEL": "${DefaultOpusArn}",
+            "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "4096",
+            "MAX_THINKING_TOKENS": "1024"
+          }
+        }
+      - { SonnetV2Arn: !GetAtt Claude35SonnetV2Profile.InferenceProfileArn, HaikuArn: !GetAtt Claude35HaikuProfile.InferenceProfileArn, DefaultSonnetArn: !GetAtt Claude4SonnetProfile.InferenceProfileArn, DefaultOpusArn: !GetAtt Claude4Opus41Profile.InferenceProfileArn }
+
+  Claude3SonnetSettingsExample:
+    Description: Claude Code settings.json example for Claude 3 Sonnet
+    Value: !Sub
+      - |
+        # After deployment, placeholders are resolved automatically
+        # .claude/settings.json example:
+        {
+          "$schema": "https://json.schemastore.org/claude-code-settings.json",
+          "model": "${Claude3SonnetArn}",
+          "env": {
+            "CLAUDE_CODE_USE_BEDROCK": "1",
+            "AWS_REGION": "${AWS::Region}",
+            "ANTHROPIC_MODEL": "${Claude3SonnetArn}",
+            "ANTHROPIC_SMALL_FAST_MODEL": "${Claude3HaikuArn}",
+            "ANTHROPIC_DEFAULT_HAIKU_MODEL": "${Claude3HaikuArn}",
+            "ANTHROPIC_DEFAULT_SONNET_MODEL": "${DefaultSonnetArn}",
+            "ANTHROPIC_DEFAULT_OPUS_MODEL": "${DefaultOpusArn}",
+            "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "4096",
+            "MAX_THINKING_TOKENS": "1024"
+          }
+        }
+      - { Claude3SonnetArn: !GetAtt Claude3SonnetProfile.InferenceProfileArn, Claude3HaikuArn: !GetAtt Claude3HaikuProfile.InferenceProfileArn, DefaultSonnetArn: !GetAtt Claude4SonnetProfile.InferenceProfileArn, DefaultOpusArn: !GetAtt Claude4Opus41Profile.InferenceProfileArn }
+
+  Claude3OpusSettingsExample:
+    Description: Claude Code settings.json example for Claude 3 Opus
+    Value: !Sub
+      - |
+        # After deployment, placeholders are resolved automatically
+        # .claude/settings.json example:
+        {
+          "$schema": "https://json.schemastore.org/claude-code-settings.json",
+          "model": "${Claude3OpusArn}",
+          "env": {
+            "CLAUDE_CODE_USE_BEDROCK": "1",
+            "AWS_REGION": "${AWS::Region}",
+            "ANTHROPIC_MODEL": "${Claude3OpusArn}",
+            "ANTHROPIC_SMALL_FAST_MODEL": "${Claude3HaikuArn}",
+            "ANTHROPIC_DEFAULT_HAIKU_MODEL": "${Claude3HaikuArn}",
+            "ANTHROPIC_DEFAULT_SONNET_MODEL": "${DefaultSonnetArn}",
+            "ANTHROPIC_DEFAULT_OPUS_MODEL": "${DefaultOpusArn}",
+            "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "4096",
+            "MAX_THINKING_TOKENS": "1024"
+          }
+        }
+      - { Claude3OpusArn: !GetAtt Claude3OpusProfile.InferenceProfileArn, Claude3HaikuArn: !GetAtt Claude3HaikuProfile.InferenceProfileArn, DefaultSonnetArn: !GetAtt Claude4SonnetProfile.InferenceProfileArn, DefaultOpusArn: !GetAtt Claude4Opus41Profile.InferenceProfileArn }
+

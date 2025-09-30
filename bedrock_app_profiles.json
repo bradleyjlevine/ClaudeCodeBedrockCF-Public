@@ -1,0 +1,92 @@
+[
+    {
+        "OutputKey": "Claude3OpusSettingsExample",
+        "OutputValue": "# After deployment, placeholders are resolved automatically\n# .claude/settings.json example:\n{\n  \"$schema\": \"https://json.schemastore.org/claude-code-settings.json\",\n  \"model\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n  \"env\": {\n    \"CLAUDE_CODE_USE_BEDROCK\": \"1\",\n    \"AWS_REGION\": \"REGION\",\n    \"ANTHROPIC_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"ANTHROPIC_SMALL_FAST_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"ANTHROPIC_DEFAULT_HAIKU_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"ANTHROPIC_DEFAULT_SONNET_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"ANTHROPIC_DEFAULT_OPUS_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"CLAUDE_CODE_MAX_OUTPUT_TOKENS\": \"4096\",\n    \"MAX_THINKING_TOKENS\": \"1024\"\n  }\n}\n",
+        "Description": "Claude Code settings.json example for Claude 3 Opus"
+    },
+    {
+        "OutputKey": "Claude45SonnetProfileArn",
+        "OutputValue": "arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID",
+        "Description": "ARN for Claude 4.5 Sonnet Profile"
+    },
+    {
+        "OutputKey": "Claude4OpusSettingsExample",
+        "OutputValue": "# After deployment, placeholders are resolved automatically\n# .claude/settings.json example:\n{\n  \"$schema\": \"https://json.schemastore.org/claude-code-settings.json\",\n  \"model\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n  \"env\": {\n    \"CLAUDE_CODE_USE_BEDROCK\": \"1\",\n    \"AWS_REGION\": \"REGION\",\n    \"ANTHROPIC_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"ANTHROPIC_SMALL_FAST_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"ANTHROPIC_CUSTOM_HEADERS\": {\n      \"anthropic-beta\": \"interleaved-thinking-2025-05-14,dev-full-thinking-2025-05-14\"\n    },\n    \"ANTHROPIC_DEFAULT_HAIKU_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"ANTHROPIC_DEFAULT_SONNET_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"ANTHROPIC_DEFAULT_OPUS_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"CLAUDE_CODE_MAX_OUTPUT_TOKENS\": \"4096\",\n    \"MAX_THINKING_TOKENS\": \"1024\"\n  }\n}\n",
+        "Description": "Claude Code settings.json example for Claude 4 Opus"
+    },
+    {
+        "OutputKey": "Claude3SonnetProfileArn",
+        "OutputValue": "arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID",
+        "Description": "ARN for Claude 3 Sonnet Profile"
+    },
+    {
+        "OutputKey": "Claude45SonnetSettingsExample",
+        "OutputValue": "# After deployment, placeholders are resolved automatically\n# .claude/settings.json example:\n{\n  \"$schema\": \"https://json.schemastore.org/claude-code-settings.json\",\n  \"model\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n  \"env\": {\n    \"CLAUDE_CODE_USE_BEDROCK\": \"1\",\n    \"AWS_REGION\": \"REGION\",\n    \"ANTHROPIC_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"ANTHROPIC_SMALL_FAST_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"ANTHROPIC_CUSTOM_HEADERS\": {\n      \"anthropic-beta\": \"context-management-2025-06-27,interleaved-thinking-2025-05-14,dev-full-thinking-2025-05-14\"\n    },\n    \"ANTHROPIC_DEFAULT_HAIKU_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"ANTHROPIC_DEFAULT_SONNET_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"ANTHROPIC_DEFAULT_OPUS_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"CLAUDE_CODE_MAX_OUTPUT_TOKENS\": \"4096\",\n    \"MAX_THINKING_TOKENS\": \"1024\"\n  }\n}\n",
+        "Description": "Claude Code settings.json example for Claude 4.5 Sonnet"
+    },
+    {
+        "OutputKey": "Claude35SonnetV2ProfileArn",
+        "OutputValue": "arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID",
+        "Description": "ARN for Claude 3.5 Sonnet v2 Profile"
+    },
+    {
+        "OutputKey": "Claude35SonnetV2SettingsExample",
+        "OutputValue": "# After deployment, placeholders are resolved automatically\n# .claude/settings.json example:\n{\n  \"$schema\": \"https://json.schemastore.org/claude-code-settings.json\",\n  \"model\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n  \"env\": {\n    \"CLAUDE_CODE_USE_BEDROCK\": \"1\",\n    \"AWS_REGION\": \"REGION\",\n    \"ANTHROPIC_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"ANTHROPIC_SMALL_FAST_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"ANTHROPIC_CUSTOM_HEADERS\": {\n      \"anthropic-beta\": \"computer-use-2024-10-22\"\n    },\n    \"ANTHROPIC_DEFAULT_HAIKU_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"ANTHROPIC_DEFAULT_SONNET_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"ANTHROPIC_DEFAULT_OPUS_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"CLAUDE_CODE_MAX_OUTPUT_TOKENS\": \"4096\",\n    \"MAX_THINKING_TOKENS\": \"1024\"\n  }\n}\n",
+        "Description": "Claude Code settings.json example for Claude 3.5 Sonnet v2"
+    },
+    {
+        "OutputKey": "Claude4OpusArn",
+        "OutputValue": "arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID",
+        "Description": "ARN for Claude 4 Opus Profile"
+    },
+    {
+        "OutputKey": "Claude37SonnetSettingsExample",
+        "OutputValue": "# After deployment, placeholders are resolved automatically\n# .claude/settings.json example:\n{\n  \"$schema\": \"https://json.schemastore.org/claude-code-settings.json\",\n  \"model\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n  \"env\": {\n    \"CLAUDE_CODE_USE_BEDROCK\": \"1\",\n    \"AWS_REGION\": \"REGION\",\n    \"ANTHROPIC_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"ANTHROPIC_SMALL_FAST_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"ANTHROPIC_CUSTOM_HEADERS\": {\n      \"anthropic-beta\": \"computer-use-2025-01-24,output-128k-2025-02-19,token-efficient-tools-2025-02-19\"\n    },\n    \"ANTHROPIC_DEFAULT_HAIKU_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"ANTHROPIC_DEFAULT_SONNET_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"ANTHROPIC_DEFAULT_OPUS_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"CLAUDE_CODE_MAX_OUTPUT_TOKENS\": \"4096\",\n    \"MAX_THINKING_TOKENS\": \"1024\"\n  }\n}\n",
+        "Description": "Claude Code settings.json example for Claude 3.7 Sonnet"
+    },
+    {
+        "OutputKey": "Claude3SonnetSettingsExample",
+        "OutputValue": "# After deployment, placeholders are resolved automatically\n# .claude/settings.json example:\n{\n  \"$schema\": \"https://json.schemastore.org/claude-code-settings.json\",\n  \"model\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n  \"env\": {\n    \"CLAUDE_CODE_USE_BEDROCK\": \"1\",\n    \"AWS_REGION\": \"REGION\",\n    \"ANTHROPIC_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"ANTHROPIC_SMALL_FAST_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"ANTHROPIC_DEFAULT_HAIKU_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"ANTHROPIC_DEFAULT_SONNET_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"ANTHROPIC_DEFAULT_OPUS_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"CLAUDE_CODE_MAX_OUTPUT_TOKENS\": \"4096\",\n    \"MAX_THINKING_TOKENS\": \"1024\"\n  }\n}\n",
+        "Description": "Claude Code settings.json example for Claude 3 Sonnet"
+    },
+    {
+        "OutputKey": "Claude4SonnetProfileArn",
+        "OutputValue": "arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID",
+        "Description": "ARN for Claude 4 Sonnet Profile"
+    },
+    {
+        "OutputKey": "Claude4Opus41Arn",
+        "OutputValue": "arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID",
+        "Description": "ARN for Claude 4.1 Opus Profile"
+    },
+    {
+        "OutputKey": "Claude3OpusProfileArn",
+        "OutputValue": "arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID",
+        "Description": "ARN for Claude 3 Opus Profile"
+    },
+    {
+        "OutputKey": "Claude3HaikuProfileArn",
+        "OutputValue": "arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID",
+        "Description": "ARN for Claude 3 Haiku Profile"
+    },
+    {
+        "OutputKey": "Claude35HaikuProfileArn",
+        "OutputValue": "arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID",
+        "Description": "ARN for Claude 3.5 Haiku Profile"
+    },
+    {
+        "OutputKey": "Claude4SonnetSettingsExample",
+        "OutputValue": "# After deployment, placeholders are resolved automatically\n# .claude/settings.json example:\n{\n  \"$schema\": \"https://json.schemastore.org/claude-code-settings.json\",\n  \"model\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n  \"env\": {\n    \"CLAUDE_CODE_USE_BEDROCK\": \"1\",\n    \"AWS_REGION\": \"REGION\",\n    \"ANTHROPIC_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"ANTHROPIC_SMALL_FAST_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"ANTHROPIC_CUSTOM_HEADERS\": {\n      \"anthropic-beta\": \"context-1m-2025-08-07,interleaved-thinking-2025-05-14,dev-full-thinking-2025-05-14\"\n    },\n    \"ANTHROPIC_DEFAULT_HAIKU_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"ANTHROPIC_DEFAULT_SONNET_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"ANTHROPIC_DEFAULT_OPUS_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"CLAUDE_CODE_MAX_OUTPUT_TOKENS\": \"4096\",\n    \"MAX_THINKING_TOKENS\": \"1024\"\n  }\n}\n",
+        "Description": "Claude Code settings.json example for Claude 4 Sonnet with 1M context window"
+    },
+    {
+        "OutputKey": "Claude37SonnetProfileArn",
+        "OutputValue": "arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID",
+        "Description": "ARN for Claude 3.7 Sonnet Profile"
+    },
+    {
+        "OutputKey": "Claude4Opus41SettingsExample",
+        "OutputValue": "# After deployment, placeholders are resolved automatically\n# .claude/settings.json example:\n{\n  \"$schema\": \"https://json.schemastore.org/claude-code-settings.json\",\n  \"model\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n  \"env\": {\n    \"CLAUDE_CODE_USE_BEDROCK\": \"1\",\n    \"AWS_REGION\": \"REGION\",\n    \"ANTHROPIC_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"ANTHROPIC_SMALL_FAST_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"ANTHROPIC_CUSTOM_HEADERS\": {\n      \"anthropic-beta\": \"interleaved-thinking-2025-05-14,dev-full-thinking-2025-05-14\"\n    },\n    \"ANTHROPIC_DEFAULT_HAIKU_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"ANTHROPIC_DEFAULT_SONNET_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"ANTHROPIC_DEFAULT_OPUS_MODEL\": \"arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/PROFILE_ID\",\n    \"CLAUDE_CODE_MAX_OUTPUT_TOKENS\": \"4096\",\n    \"MAX_THINKING_TOKENS\": \"1024\"\n  }\n}\n",
+        "Description": "Claude Code settings.json example for Claude 4.1 Opus"
+    }
+]

@@ -1,0 +1,3 @@
+aws bedrock list-inference-profiles --profile "YOUR_PROFILE_NAME" --query 'inferenceProfileSummaries[?contains(inferenceProfileName, `Claude`)]' > claude_mods.json
+aws cloudformation deploy --profile "YOUR_PROFILE_NAME" --template-file claude-models.yaml --stack-name claude-code-models
+aws cloudformation describe-stacks --profile "YOUR_PROFILE_NAME" --stack-name claude-code-models --query "Stacks[0].Outputs" --output json > bedrock_app_profiles.json
