@@ -4,7 +4,7 @@ A CloudFormation template to automatically deploy Application Inference Profiles
 
 ## Overview
 
-This project automates the creation of AWS Bedrock Application Inference Profiles for various Claude models (Claude 4, Claude 3.7, Claude 3.5) to be used with Claude Code. It provides:
+This project automates the creation of AWS Bedrock Application Inference Profiles for various Claude models (Claude 4.5, Claude 4, Claude 3.7, Claude 3.5) to be used with Claude Code. It provides:
 
 - CloudFormation template for creating the profiles
 - Configuration examples for Claude Code settings
@@ -47,7 +47,8 @@ The template creates Application Inference Profiles for:
 - Claude 4.5 Sonnet
 - Claude 4 Sonnet (with 1M context window option)
 - Claude 3.7 Sonnet
-- Claude 3.5 Haikuc
+- Claude 4.5 Haiku
+- Claude 3.5 Haiku
 - Claude 3.5 Sonnet v2
 - Claude 4 Opus
 - Claude 4.1 Opus
@@ -63,6 +64,7 @@ Below is a list of available configuration examples with their relative cost imp
 |-------|-------------------|----------|--------------|
 | Claude 3 Haiku | Claude3HaikuSettingsExample | Fastest, smallest context window | $ |
 | Claude 3.5 Haiku | Claude35HaikuSettingsExample | Improved speed/quality balance | $ |
+| Claude 4.5 Haiku | Claude45HaikuSettingsExample | Latest Haiku model, context-management-2025-06-27, interleaved-thinking-2025-05-14 | $$ |
 | Claude 3 Sonnet | Claude3SonnetSettingsExample | Balanced performance | $$ |
 | Claude 3.5 Sonnet v2 | Claude35SonnetV2SettingsExample | Improved reasoning, computer-use-2024-10-22 | $$ |
 | Claude 3.7 Sonnet | Claude37SonnetSettingsExample | Enhanced capabilities, computer-use-2025-01-24, output-128k-2025-02-19, token-efficient-tools-2025-02-19 | $$ |
@@ -70,7 +72,7 @@ Below is a list of available configuration examples with their relative cost imp
 | Claude 4.5 Sonnet | Claude45SonnetSettingsExample | Latest Sonnet model, context-management-2025-06-27, interleaved-thinking-2025-05-14 | $$$ |
 | Claude 3 Opus | Claude3OpusSettingsExample | High capability | $$$$ |
 | Claude 4 Opus | Claude4OpusSettingsExample | Premium performance, interleaved-thinking-2025-05-14 | $$$$$ |
-| Claude 4.1 Opus | Claude41OpusSettingsExample | Latest premium model, interleaved-thinking-2025-05-14 | $$$$$ |
+| Claude 4.1 Opus | Claude4Opus41SettingsExample | Latest premium model, interleaved-thinking-2025-05-14 | $$$$$ |
 
 *Note: Actual costs depend on your usage patterns and current AWS Bedrock pricing. Refer to AWS Bedrock documentation for the most up-to-date pricing information.*
 
@@ -92,8 +94,8 @@ Example `.claude/settings.json`:
     "CLAUDE_CODE_USE_BEDROCK": "1",
     "AWS_REGION": "REGION",
     "ANTHROPIC_MODEL": "arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/Claude4Sonnet",
-    "ANTHROPIC_SMALL_FAST_MODEL": "arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/Claude35Haiku",
-    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/Claude35Haiku",
+    "ANTHROPIC_SMALL_FAST_MODEL": "arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/Claude45Haiku",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/Claude45Haiku",
     "ANTHROPIC_DEFAULT_SONNET_MODEL": "arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/Claude4Sonnet",
     "ANTHROPIC_DEFAULT_OPUS_MODEL": "arn:aws:bedrock:REGION:ACCOUNT_ID:application-inference-profile/Claude41Opus",
     "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "4096",
@@ -135,9 +137,9 @@ Claude models on AWS Bedrock support various beta features that can be enabled t
 | Beta Header | Compatible Models | Description |
 |-------------|------------------|-------------|
 | `context-1m-2025-08-07` | Claude 4 Sonnet | Enables 1M token context window |
-| `context-management-2025-06-27` | Claude 4.5 Sonnet | Provides improved context management capabilities |
-| `interleaved-thinking-2025-05-14` | Claude 4 models | Enables interleaved thinking capability |
-| `dev-full-thinking-2025-05-14` | Claude 4 models | Developer mode with full thinking (requires account team contact) |
+| `context-management-2025-06-27` | Claude 4.5 Sonnet, Claude 4.5 Haiku | Provides improved context management capabilities |
+| `interleaved-thinking-2025-05-14` | Claude 4 models, Claude 4.5 Haiku | Enables interleaved thinking capability |
+| `dev-full-thinking-2025-05-14` | Claude 4 models, Claude 4.5 Haiku | Developer mode with full thinking (requires account team contact) |
 | `computer-use-2025-01-24` | Claude 3.7 Sonnet | Enables computer use capability |
 | `computer-use-2024-10-22` | Claude 3.5 Sonnet v2 | Enables computer use capability |
 | `token-efficient-tools-2025-02-19` | Claude 3.7 Sonnet | Enables token-efficient tools capability |
